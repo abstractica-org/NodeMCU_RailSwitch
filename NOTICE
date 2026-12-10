@@ -1,0 +1,13 @@
+NodeMCU_RailSwitch
+Copyright 2025-2026 Tog Grundtvig
+
+Not included in this repository; supplied by PlatformIO when firmware using
+this code is built, and linked into the firmware image:
+
+- ESP8266 Arduino core (framework = arduino), LGPL-2.1, https://github.com/esp8266/Arduino
+- WiFiManager by tzapu (tzapu/WiFiManager@^0.16.0), MIT, https://github.com/tzapu/WiFiManager
+- AccelStepper by Mike McCauley (waspinator/AccelStepper@1.61), GPL-3.0 or commercial, https://github.com/waspinator/AccelStepper
+- abstractica-org's own NodeMCU libraries (NodeMCU_RemoteDevice, NodeMCU_LEDBlinker), Apache-2.0
+
+A firmware image built with AccelStepper is a combined work under GPL-3.0
+(Apache-2.0 code may be included in GPL-3.0 works).
